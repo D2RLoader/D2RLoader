@@ -39,7 +39,9 @@ Some antivirus programs flag `D2RLoader.exe`. D2RLoader starts the game and chan
 
 ## Help
 
-Ask in the [D2RLoader Discord](https://discord.gg/eEHT2kcBMf).
+- **Questions and help with the setup:** ask in the [D2RLoader Discord](https://discord.gg/eEHT2kcBMf).
+- **Bugs and crashes:** [open a bug report](https://github.com/D2RLoader/D2RLoader/issues/new/choose). You can also report them on Discord.
+- **Security problems:** [report them privately](https://github.com/D2RLoader/D2RLoader/security/advisories/new). Do not open a public issue for them.
 
 ## Links
 
