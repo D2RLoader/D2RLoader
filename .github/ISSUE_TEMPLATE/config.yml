@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and help
+    url: https://discord.gg/eEHT2kcBMf
+    about: Ask questions, get help with the setup, and share ideas in the D2RLoader Discord.
+  - name: Antivirus warning
+    url: https://github.com/D2RLoader/D2RLoader#antivirus-warnings
+    about: Read this first if your antivirus program flags D2RLoader.
+  - name: Security problem
+    url: https://github.com/D2RLoader/D2RLoader/security/advisories/new
+    about: Report a security problem privately. Do not open a public issue for it.
