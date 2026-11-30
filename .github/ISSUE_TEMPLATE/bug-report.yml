@@ -1,0 +1,73 @@
+name: Bug report
+description: Report a bug or a crash in D2RLoader.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Search the [open issues](https://github.com/D2RLoader/D2RLoader/issues) first. Maybe someone already reported it.
+
+        **Everything you post here is public, also the files you attach.** Anyone with the link can download them, without a GitHub account.
+  - type: input
+    id: version
+    attributes:
+      label: D2RLoader version
+      description: The first line of d2rloader.log shows it.
+      placeholder: 1.4.0-beta
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened
+      description: What did you see, and what did you expect to see?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen again
+      description: Begin when you start the game. Say if it happens every time or only sometimes.
+      placeholder: |
+        1. Start D2RLoader with the mod ...
+        2. Open ...
+        3. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: game
+    attributes:
+      label: Where it happened
+      options:
+        - Single player
+        - TCP/IP game, I was the host
+        - TCP/IP game, I joined
+        - Menus, before a game
+        - At start, before the menus
+    validations:
+      required: true
+  - type: input
+    id: mod
+    attributes:
+      label: Mod
+      description: The name and version of the mod, or "none".
+  - type: textarea
+    id: files
+    attributes:
+      label: Log and crash files
+      description: |
+        Attach the files here. Drag them into this box.
+
+        - `d2rloader.log`, in `<game folder>\d2rloader\logs`. D2RLoader starts a new log each time you start the game, so copy the log before you start the game again.
+        - After a crash: the `.log` files of that crash, in `<game folder>\d2rloader\crashes`.
+        - Optional: the crash dump (`.dmp`) from the same folder. Put it into a ZIP file first. GitHub accepts files up to 25 MB. D2RLoader writes a dump only when `write_crash_dumps = true` in `<game folder>\d2rloader\config\d2rloader.toml`.
+    validations:
+      required: true
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Public files
+      description: Log files can show your Windows user name in file paths. A crash dump holds a copy of the game memory. It can show your Windows user name, character names, chat text, and in a TCP/IP game the IP addresses of the other players.
+      options:
+        - label: I understand that the files I attach are public.
+          required: true
