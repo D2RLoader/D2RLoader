@@ -11,27 +11,9 @@ body:
   - type: input
     id: version
     attributes:
-      label: D2RLoader version
-      description: The first line of d2rloader.log shows it.
-      placeholder: 1.4.0-beta
-    validations:
-      required: true
-  - type: textarea
-    id: problem
-    attributes:
-      label: What happened
-      description: What did you see, and what did you expect to see?
-    validations:
-      required: true
-  - type: textarea
-    id: steps
-    attributes:
-      label: Steps to make it happen again
-      description: Begin when you start the game. Say if it happens every time or only sometimes.
-      placeholder: |
-        1. Start D2RLoader with the mod ...
-        2. Open ...
-        3. ...
+      label: Version and mod
+      description: The D2RLoader version (the first line of d2rloader.log shows it) and the mod name or "none". Include the mod version if you know it.
+      placeholder: 1.4.0-beta, none
     validations:
       required: true
   - type: dropdown
@@ -46,23 +28,36 @@ body:
         - At start, before the menus
     validations:
       required: true
-  - type: input
-    id: mod
+  - type: textarea
+    id: problem
     attributes:
-      label: Mod
-      description: The name and version of the mod, or "none".
+      label: What happened and what you expected
+      description: What did you see, and what did you expect to see?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Begin when you start the game. If it only happens sometimes, tell us the last thing you did before it happened.
+      placeholder: |
+        1. Start D2RLoader with the mod ...
+        2. Open ...
+        3. ...
+    validations:
+      required: true
   - type: textarea
     id: files
     attributes:
       label: Log and crash files
       description: |
-        Attach the files here. Drag them into this box.
+        You can report a bug without files. To share files, drag them into this box.
 
         - `d2rloader.log`, in `<game folder>\d2rloader\logs`. D2RLoader starts a new log each time you start the game, so copy the log before you start the game again.
         - After a crash: the `.log` files of that crash, in `<game folder>\d2rloader\crashes`.
         - Optional: the crash dump (`.dmp`) from the same folder. Put it into a ZIP file first. GitHub accepts files up to 25 MB. D2RLoader writes a dump only when `write_crash_dumps = true` in `<game folder>\d2rloader\config\d2rloader.toml`.
     validations:
-      required: true
+      required: false
   - type: checkboxes
     id: public
     attributes:
@@ -71,3 +66,7 @@ body:
       options:
         - label: I understand that the files I attach are public.
           required: true
+  - type: markdown
+    attributes:
+      value: |
+        **Public sharing:** this report and your edits are also posted in the public D2RLoader Discord forum bug-report with your GitHub username. New comments are copied there. Files stay on GitHub. Replies written on Discord appear here only from members who chose to share them.

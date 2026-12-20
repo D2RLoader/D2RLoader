@@ -1,0 +1,35 @@
+name: Feature request
+description: Suggest a change to D2RLoader.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search the [open issues](https://github.com/D2RLoader/D2RLoader/issues) first. Someone may have already requested this feature.
+
+        **Everything you post here is public, also the files you attach.** Anyone with the link can download them, without a GitHub account.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem do you have?
+      description: Tell us what you want to do and what gets in the way.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What should the game do?
+      description: Describe what you want to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example or workaround (optional)
+      description: Give an example or tell us how you handle this now.
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: |
+        **Public sharing:** this request and your edits are also posted in the public D2RLoader Discord forum feature-request with your GitHub username. New comments are copied there. Files stay on GitHub. Replies written on Discord appear here only from members who chose to share them.
