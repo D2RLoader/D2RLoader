@@ -8,14 +8,6 @@ body:
         Thanks for the report. Search the [open issues](https://github.com/D2RLoader/D2RLoader/issues) first. Maybe someone already reported it.
 
         **Everything you post here is public, also the files you attach.** Anyone with the link can download them, without a GitHub account.
-  - type: input
-    id: version
-    attributes:
-      label: Version and mod
-      description: The D2RLoader version (the first line of d2rloader.log shows it) and the mod name or "none". Include the mod version if you know it.
-      placeholder: 1.4.0-beta, none
-    validations:
-      required: true
   - type: dropdown
     id: game
     attributes:
@@ -51,13 +43,24 @@ body:
     attributes:
       label: Log and crash files
       description: |
-        You can report a bug without files. To share files, drag them into this box.
+        Drag one `d2rloader.log` from `<game folder>\d2rloader\logs` into this box. Keep its name and put each file on a separate line. Copy the log before you start the game again. D2RLoader starts a new log each time.
 
-        - `d2rloader.log`, in `<game folder>\d2rloader\logs`. D2RLoader starts a new log each time you start the game, so copy the log before you start the game again.
-        - After a crash: the `.log` files of that crash, in `<game folder>\d2rloader\crashes`.
+        Review the files for private information before you attach them. If you do not have a log you can share, check the box below. You can still report the bug.
+
+        - After a crash, you can also attach the `.log` files from `<game folder>\d2rloader\crashes`.
         - Optional: the crash dump (`.dmp`) from the same folder. Put it into a ZIP file first. GitHub accepts files up to 25 MB. D2RLoader writes a dump only when `write_crash_dumps = true` in `<game folder>\d2rloader\config\d2rloader.toml`.
     validations:
       required: false
+  - type: checkboxes
+    id: diagnostic
+    attributes:
+      label: Diagnostic log
+      description: The bot can read one uncompressed d2rloader.log up to 8 MiB. It skips this step if you check the second box.
+      options:
+        - label: I agree that the bot may automatically read the d2rloader.log I supply and publicly post the D2RLoader version, mod name and mod version on GitHub and Discord.
+          required: true
+        - label: I have no d2rloader.log I can share.
+          required: false
   - type: checkboxes
     id: public
     attributes:

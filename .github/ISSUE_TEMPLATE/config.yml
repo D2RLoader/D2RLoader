@@ -6,6 +6,3 @@ contact_links:
   - name: Antivirus warning
     url: https://github.com/D2RLoader/D2RLoader#antivirus-warnings
     about: Read this first if your antivirus program flags D2RLoader.
-  - name: Security problem
-    url: https://github.com/D2RLoader/D2RLoader/security/advisories/new
-    about: Report a security problem privately. Do not open a public issue for it.
