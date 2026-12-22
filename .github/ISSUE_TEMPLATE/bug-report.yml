@@ -1,5 +1,5 @@
 name: Bug report
-description: Report a bug or a crash in D2RLoader.
+description: Report a bug or a crash in D2RLoader or the Plugin SDK.
 labels: ["bug"]
 body:
   - type: markdown
@@ -24,7 +24,7 @@ body:
     id: problem
     attributes:
       label: What happened and what you expected
-      description: What did you see, and what did you expect to see?
+      description: What did you see, and what did you expect to see? For a Plugin SDK bug, also give the SDK version, the name of the function and a short code example.
     validations:
       required: true
   - type: textarea
